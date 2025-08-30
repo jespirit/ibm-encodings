@@ -1,0 +1,4 @@
+*           text working-tree-encoding=utf-8
+
+*.jcl       text working-tree-encoding=ibm-037
+*.md        text working-tree-encoding=iso-8859-1
